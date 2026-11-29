@@ -1,0 +1,281 @@
+{
+  "title": "Gestione delle manutenzioni del verde",
+  "description": "Bacheca per organizzare le richieste di manutenzione del verde pubblico per stato, priorità e quartiere.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-verde",
+      "title": "Richieste di manutenzione",
+      "description": "Richieste inventate da assegnare e seguire nelle diverse fasi di intervento.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Alta priorità",
+          "value": "2"
+        },
+        {
+          "label": "In assegnazione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice richiesta",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "V-205",
+          "Lumo",
+          "Potatura alberi",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "V-206",
+          "Vela",
+          "Sfalcio prato",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "V-207",
+          "Nubi",
+          "Riparazione irrigazione",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "V-208",
+          "Lumo",
+          "Rimozione ramo",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "V-209",
+          "Riva Chiara",
+          "Pulizia aiuole",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "V-210",
+          "Vela",
+          "Potatura siepe",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "V-211",
+          "Nubi",
+          "Ripristino prato",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "V-212",
+          "Riva Chiara",
+          "Controllo alberature",
+          "Bassa",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice richiesta",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-in-corso",
+      "title": "Interventi in corso",
+      "description": "Attività già assegnate, con priorità e stato aggiornato.",
+      "metrics": [
+        {
+          "label": "Da assegnare",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "2"
+        },
+        {
+          "label": "Completate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Quartiere",
+        "Attività",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "I-501",
+          "Lumo",
+          "Potatura alberi",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "I-502",
+          "Vela",
+          "Sfalcio prato",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "I-503",
+          "Nubi",
+          "Riparazione irrigazione",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "I-504",
+          "Riva Chiara",
+          "Pulizia aiuole",
+          "Media",
+          "Completata"
+        ],
+        [
+          "I-505",
+          "Lumo",
+          "Rimozione ramo",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "I-506",
+          "Vela",
+          "Potatura siepe",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "I-507",
+          "Nubi",
+          "Ripristino prato",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "I-508",
+          "Riva Chiara",
+          "Controllo alberature",
+          "Bassa",
+          "Da valutare"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Quartiere",
+        "Attività",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "segnalazioni-per-quartiere",
+      "title": "Segnalazioni per quartiere",
+      "description": "Elenco delle segnalazioni ricevute, utile per individuare le zone con più necessità di intervento.",
+      "metrics": [
+        {
+          "label": "Segnalazioni da valutare",
+          "value": "3"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "Quartieri coinvolti",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Codice segnalazione",
+        "Quartiere",
+        "Area verde",
+        "Problema segnalato",
+        "Priorità"
+      ],
+      "rows": [
+        [
+          "S-801",
+          "Lumo",
+          "Giardino delle Vele",
+          "Ramo spezzato",
+          "Alta"
+        ],
+        [
+          "S-802",
+          "Vela",
+          "Parco dei Nubi",
+          "Irrigazione irregolare",
+          "Media"
+        ],
+        [
+          "S-803",
+          "Nubi",
+          "Aiuola del Faro",
+          "Erba alta",
+          "Bassa"
+        ],
+        [
+          "S-804",
+          "Riva Chiara",
+          "Viale dei Tigli",
+          "Albero inclinato",
+          "Alta"
+        ],
+        [
+          "S-805",
+          "Lumo",
+          "Parco delle Lanterne",
+          "Siepe da contenere",
+          "Media"
+        ],
+        [
+          "S-806",
+          "Vela",
+          "Giardino delle Vele",
+          "Prato danneggiato",
+          "Bassa"
+        ],
+        [
+          "S-807",
+          "Nubi",
+          "Aiuola del Faro",
+          "Rami da potare",
+          "Media"
+        ],
+        [
+          "S-808",
+          "Riva Chiara",
+          "Parco dei Nubi",
+          "Rifiuti nell'aiuola",
+          "Bassa"
+        ]
+      ],
+      "form": [
+        "Codice segnalazione",
+        "Quartiere",
+        "Area verde",
+        "Problema segnalato",
+        "Priorità"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
